@@ -2,7 +2,6 @@
 
 # 🧮 Finanças & Estatística com Python
 
-### Aprender fazendo: cada conceito vira código que você roda e modifica
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
