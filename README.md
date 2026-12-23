@@ -6,22 +6,22 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
-![Notebooks](https://img.shields.io/badge/notebooks-5-6D28D9)
+![Notebooks](https://img.shields.io/badge/notebooks-6-6D28D9)
 ![Idioma](https://img.shields.io/badge/idioma-português-009C3B)
 
 </div>
 
 ---
 
-> ### ⚠️ Aviso importante
-> Este repositório tem **apenas conteúdo de estudo**, com finalidade educacional. **Nada aqui é recomendação de investimento**, oferta ou sugestão de compra ou venda de qualquer ativo, nem consultoria financeira.
+> ### ⚠️ Aviso importante: fins exclusivamente didáticos
+> Este repositório existe **apenas para estudo e ensino**. **Nada aqui é recomendação de investimento** nem de crédito, oferta ou sugestão de compra ou venda de qualquer ativo, nem consultoria financeira.
 > Empresas, carteiras e números são, em geral, fictícios ou simulados, e o material pode conter erros. Resultados passados ou simulados não garantem resultados futuros. Para decidir sobre o seu dinheiro, procure um profissional habilitado.
 
 ---
 
 ## 👋 Sobre
 
-Cinco notebooks de estudo que respondem a perguntas como *"essa ação está cara?"*, *"quanto posso perder amanhã?"* e *"qual a chance de o estoque acabar?"*, sempre com código.
+Seis notebooks de estudo que respondem a perguntas como *"essa ação está cara?"*, *"quanto posso perder amanhã?"* *"qual a chance de o estoque acabar?"* e *"uma rede neural consegue prever o risco?"*, sempre com código.
 
 ## 🗺️ Por onde começar
 
@@ -31,6 +31,7 @@ flowchart LR
     B --> C[💻 Métodos<br>Computacionais]
     D[📊 Análise<br>Fundamentalista] --> C
     C --> E[📈 Finanças<br>Quantitativas]
+    E --> F[🧠 Deep Learning<br>em Finanças]
 ```
 
 É só uma sugestão: cada notebook pode ser aberto sozinho.
@@ -43,11 +44,13 @@ flowchart LR
 
 **Quanto vale uma empresa?** Das demonstrações contábeis ao preço justo.
 
-`Múltiplos` `Fluxo de caixa descontado` `Custo de capital` `Black-Scholes` `Opções reais`
+`Dados reais (CVM, BCB, cotações)` `Múltiplos` `Fluxo de caixa descontado` `Custo de capital` `Black-Scholes` `Opções reais`
 
-📄 [Ver notebook](Notebook%20Analise%20Fundamentalista.ipynb) · 282 células
+📄 [Ver notebook](Notebook%20Analise%20Fundamentalista.ipynb) · 320 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/main/Notebook%20Analise%20Fundamentalista.ipynb)
+> Para a parte de dados reais, mantenha `dados_b3.py` e `atualizar.py` na mesma pasta (no Colab, envie pelo painel 📂). As fontes podem mudar ou ficar fora do ar; confira os números nos documentos oficiais.
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Analise%20Fundamentalista.ipynb)
 
 ---
 
@@ -57,9 +60,9 @@ flowchart LR
 
 `Monte Carlo` `Bootstrap` `Markowitz` `CAPM` `Derivativos` `Black-Litterman`
 
-📄 [Ver notebook](Notebook%20Metodos%20Computacionais%20em%20Financas.ipynb) · 891 células
+📄 [Ver notebook](Notebook%20Metodos%20Computacionais%20em%20Financas.ipynb) · 928 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/main/Notebook%20Metodos%20Computacionais%20em%20Financas.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Metodos%20Computacionais%20em%20Financas.ipynb)
 
 ---
 
@@ -69,9 +72,9 @@ flowchart LR
 
 `VaR e CVaR` `Programação linear` `Séries temporais` `Kelly` `Machine learning`
 
-📄 [Ver notebook](Notebook%20Financas%20Quantitativas.ipynb) · 152 células
+📄 [Ver notebook](Notebook%20Financas%20Quantitativas.ipynb) · 153 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/main/Notebook%20Financas%20Quantitativas.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Financas%20Quantitativas.ipynb)
 
 ---
 
@@ -81,9 +84,9 @@ flowchart LR
 
 `Regressão` `Resíduos` `ANOVA` `Ridge` `LASSO` `Random Forest`
 
-📄 [Ver notebook](Notebook%20Modelos%20Lineares.ipynb) · 221 células
+📄 [Ver notebook](Notebook%20Modelos%20Lineares.ipynb) · 222 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/main/Notebook%20Modelos%20Lineares.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Modelos%20Lineares.ipynb)
 
 ---
 
@@ -93,9 +96,23 @@ flowchart LR
 
 `Probabilidade` `Variáveis aleatórias` `Teoremas-limite` `Espectro` `Poisson` `Markov`
 
-📄 [Ver notebook](Notebook%20Processos%20Estocasticos.ipynb) · 477 células
+📄 [Ver notebook](Notebook%20Processos%20Estocasticos.ipynb) · 1168 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/main/Notebook%20Processos%20Estocasticos.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Processos%20Estocasticos.ipynb)
+
+---
+
+### 🧠 Redes Neurais, Deep Learning e Finanças
+
+**Das redes neurais ao mercado.** Fundamentos, visão, texto e uma parte de aplicações financeiras.
+
+`Keras` `LSTM` `Volatilidade` `Crédito` `Fraude` `VaR` `Backtest com custos`
+
+📄 [Ver notebook](Notebook%20Redes%20Neurais%20e%20Deep%20Learning.ipynb) · 989 células
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Redes%20Neurais%20e%20Deep%20Learning.ipynb)
+
+> A parte de finanças usa dados simulados e mostra também onde a rede **não** ganha de modelos simples. É exemplo didático, não estratégia de investimento.
 
 ---
 
@@ -141,7 +158,7 @@ KAY, S. *Intuitive Probability and Random Processes Using MATLAB*. Springer, 200
 
 ## 📝 Aviso
 
-Conteúdo exclusivamente para estudos. **Não é recomendação de investimento.**
+Conteúdo com fins **exclusivamente didáticos**. **Não é recomendação de investimento.**
 
 ---
 
