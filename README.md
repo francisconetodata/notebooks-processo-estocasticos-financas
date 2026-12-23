@@ -45,7 +45,7 @@ flowchart LR
 
 `Dados reais (CVM, BCB, cotações)` `Múltiplos` `Fluxo de caixa descontado` `Custo de capital` `Black-Scholes` `Opções reais`
 
-📄 [Ver notebook](Notebook%20Analise%20Fundamentalista.ipynb) · 320 células
+📄 [Ver notebook](Notebook%20Analise%20Fundamentalista.ipynb) · 520 células
 
 > Para a parte de dados reais, mantenha `dados_b3.py` e `atualizar.py` na mesma pasta (no Colab, envie pelo painel 📂). As fontes podem mudar ou ficar fora do ar; confira os números nos documentos oficiais.
 
@@ -58,7 +58,7 @@ flowchart LR
 
 `Monte Carlo` `Bootstrap` `Markowitz` `CAPM` `Derivativos` `Black-Litterman`
 
-📄 [Ver notebook](Notebook%20Metodos%20Computacionais%20em%20Financas.ipynb) · 928 células
+📄 [Ver notebook](Notebook%20Metodos%20Computacionais%20em%20Financas.ipynb) · 998 células
 
 
 ---
@@ -69,7 +69,7 @@ flowchart LR
 
 `VaR e CVaR` `Programação linear` `Séries temporais` `Kelly` `Machine learning`
 
-📄 [Ver notebook](Notebook%20Financas%20Quantitativas.ipynb) · 153 células
+📄 [Ver notebook](Notebook%20Financas%20Quantitativas.ipynb) · 551 células
 
 
 ---
@@ -78,9 +78,9 @@ flowchart LR
 
 **Da reta de regressão à floresta aleatória.**
 
-`Regressão` `Resíduos` `ANOVA` `Ridge` `LASSO` `Random Forest`
+`Regressão` `Resíduos` `ANOVA` `Ridge` `LASSO` `Random Forest` `Preço de diamantes`
 
-📄 [Ver notebook](Notebook%20Modelos%20Lineares.ipynb) · 222 células
+📄 [Ver notebook](Notebook%20Modelos%20Lineares.ipynb) · 407 células
 
 
 ---
@@ -91,7 +91,7 @@ flowchart LR
 
 `Probabilidade` `Variáveis aleatórias` `Teoremas-limite` `Espectro` `Poisson` `Markov`
 
-📄 [Ver notebook](Notebook%20Processos%20Estocasticos.ipynb) · 1168 células
+📄 [Ver notebook](Notebook%20Processos%20Estocasticos.ipynb) · 1183 células
 
 
 ---
@@ -102,7 +102,7 @@ flowchart LR
 
 `Keras` `LSTM` `Volatilidade` `Crédito` `Fraude` `VaR` `Backtest com custos`
 
-📄 [Ver notebook](Notebook%20Redes%20Neurais%20e%20Deep%20Learning.ipynb) · 989 células
+📄 [Ver notebook](Notebook%20Redes%20Neurais%20e%20Deep%20Learning.ipynb) · 1012 células
 
 
 > A parte de finanças usa dados simulados e mostra também onde a rede **não** ganha de modelos simples. É exemplo didático, não estratégia de investimento.
@@ -141,9 +141,9 @@ jupyter notebook
 
 ## 📁 Dados
 
-O notebook de **Modelos Lineares** usa o arquivo `boston_corrected.txt`, que deve ficar na mesma pasta. No Colab, envie o arquivo pelo painel 📂 antes de executar.
+O notebook de **Modelos Lineares** usa o arquivo `diamantes.csv`, que deve ficar na mesma pasta. No Colab, envie o arquivo pelo painel 📂 antes de executar.
 
-> ⚠️ A base *Boston Housing* é um clássico didático, mas inclui uma variável construída a partir de critério racial e é criticada por isso. Use apenas para estudo.
+É uma amostra sorteada de 5.000 pedras da base *diamonds*, do pacote [ggplot2](https://ggplot2.tidyverse.org/reference/diamonds.html), com colunas renomeadas para o português.
 
 ## 📖 Referência
 
