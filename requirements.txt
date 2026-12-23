@@ -1,0 +1,14 @@
+# Testado com Python 3.11
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+matplotlib==3.11.2
+statsmodels==0.15.0
+scikit-learn==1.9.1
+notebook==7.7.0
+ipykernel==7.4.0
+tensorflow==2.22.1
+keras==3.16.0
+requests==2.34.2
+openpyxl==3.1.5
+yfinance==1.9.0
