@@ -50,7 +50,6 @@ flowchart LR
 
 > Para a parte de dados reais, mantenha `dados_b3.py` e `atualizar.py` na mesma pasta (no Colab, envie pelo painel 📂). As fontes podem mudar ou ficar fora do ar; confira os números nos documentos oficiais.
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Analise%20Fundamentalista.ipynb)
 
 ---
 
@@ -62,7 +61,6 @@ flowchart LR
 
 📄 [Ver notebook](Notebook%20Metodos%20Computacionais%20em%20Financas.ipynb) · 928 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Metodos%20Computacionais%20em%20Financas.ipynb)
 
 ---
 
@@ -74,7 +72,6 @@ flowchart LR
 
 📄 [Ver notebook](Notebook%20Financas%20Quantitativas.ipynb) · 153 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Financas%20Quantitativas.ipynb)
 
 ---
 
@@ -86,7 +83,6 @@ flowchart LR
 
 📄 [Ver notebook](Notebook%20Modelos%20Lineares.ipynb) · 222 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Modelos%20Lineares.ipynb)
 
 ---
 
@@ -98,7 +94,6 @@ flowchart LR
 
 📄 [Ver notebook](Notebook%20Processos%20Estocasticos.ipynb) · 1168 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Processos%20Estocasticos.ipynb)
 
 ---
 
@@ -110,7 +105,6 @@ flowchart LR
 
 📄 [Ver notebook](Notebook%20Redes%20Neurais%20e%20Deep%20Learning.ipynb) · 989 células
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francisconetodata/notebooks-processo-estocasticos-financas/blob/master/Notebook%20Redes%20Neurais%20e%20Deep%20Learning.ipynb)
 
 > A parte de finanças usa dados simulados e mostra também onde a rede **não** ganha de modelos simples. É exemplo didático, não estratégia de investimento.
 
